@@ -92,7 +92,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String exerciseCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n개 운동', one: '$n개 운동');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n개 운동',
+      one: '$n개 운동',
+    );
     return '$_temp0';
   }
 
@@ -160,7 +165,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String startCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n개 운동', one: '$n개 운동');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n개 운동',
+      one: '$n개 운동',
+    );
     return '시작 · $_temp0';
   }
 
@@ -349,7 +359,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String finishBodyPr(int prs) {
-    String _temp0 = intl.Intl.pluralLogic(prs, locale: localeName, other: '$prs개 운동', one: '1개 운동');
+    String _temp0 = intl.Intl.pluralLogic(
+      prs,
+      locale: localeName,
+      other: '$prs개 운동',
+      one: '1개 운동',
+    );
     return '$_temp0에서 역대 최고 중량을 들었습니다. 기록에 저장됐습니다.';
   }
 
@@ -372,7 +387,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String prCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '새 기록 $n개', one: '새 기록 $n개');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '새 기록 $n개',
+      one: '새 기록 $n개',
+    );
     return '$_temp0';
   }
 
@@ -448,7 +468,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String sessionsLogged(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '운동 $n회 기록', one: '운동 $n회 기록');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '운동 $n회 기록',
+      one: '운동 $n회 기록',
+    );
     return '$_temp0';
   }
 
@@ -1009,7 +1034,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String photoNextIn(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '다음 사진까지 $n일', one: '다음 사진은 내일');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '다음 사진까지 $n일',
+      one: '다음 사진은 내일',
+    );
     return '$_temp0';
   }
 
@@ -1037,7 +1067,13 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String daysApart(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일 간격', one: '1일 간격', zero: '같은 날');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일 간격',
+      one: '1일 간격',
+      zero: '같은 날',
+    );
     return '$_temp0';
   }
 
@@ -1172,7 +1208,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String setCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n세트', one: '$n세트');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n세트',
+      one: '$n세트',
+    );
     return '$_temp0';
   }
 
@@ -1426,7 +1467,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String importDone(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '운동 $n회 가져옴', one: '운동 $n회 가져옴');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '운동 $n회 가져옴',
+      one: '운동 $n회 가져옴',
+    );
     return '$_temp0';
   }
 
@@ -1795,7 +1841,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String daysUnit(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '일', one: '일');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '일',
+      one: '일',
+    );
     return '$_temp0';
   }
 
@@ -1854,7 +1905,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String perWeek(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '주 $n회', one: '주 $n회');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '주 $n회',
+      one: '주 $n회',
+    );
     return '$_temp0';
   }
 
@@ -1972,7 +2028,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String platesOwned(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n개 크기', one: '$n개 크기');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n개 크기',
+      one: '$n개 크기',
+    );
     return '$_temp0';
   }
 
@@ -2119,7 +2180,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String templateAdded(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '루틴 $n개 추가됨', one: '루틴 $n개 추가됨');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '루틴 $n개 추가됨',
+      one: '루틴 $n개 추가됨',
+    );
     return '$_temp0';
   }
 
@@ -2146,7 +2212,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String dayCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일', one: '$n일');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일',
+      one: '$n일',
+    );
     return '$_temp0';
   }
 
@@ -2457,7 +2528,15 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String badgeName(String id) {
-    String _temp0 = intl.Intl.selectLogic(id, {'gold': '골드', 'blue': '블루', 'green': '그린', 'other': '배지'});
+    String _temp0 = intl.Intl.selectLogic(
+      id,
+      {
+        'gold': '골드',
+        'blue': '블루',
+        'green': '그린',
+        'other': '배지',
+      },
+    );
     return '$_temp0';
   }
 
@@ -2489,13 +2568,16 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String heatToneName(String id) {
-    String _temp0 = intl.Intl.selectLogic(id, {
-      'ember': '불씨',
-      'green': '그린',
-      'blue': '블루',
-      'mono': '회색',
-      'other': '색상',
-    });
+    String _temp0 = intl.Intl.selectLogic(
+      id,
+      {
+        'ember': '불씨',
+        'green': '그린',
+        'blue': '블루',
+        'mono': '회색',
+        'other': '색상',
+      },
+    );
     return '$_temp0';
   }
 
@@ -2808,7 +2890,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String routineCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '루틴 $n개');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '루틴 $n개',
+    );
     return '$_temp0';
   }
 
@@ -2823,7 +2909,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String routinesAdded(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '루틴 $n개를 추가했어요');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '루틴 $n개를 추가했어요',
+    );
     return '$_temp0';
   }
 
@@ -3042,7 +3132,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String repCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n회', one: '$n회');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n회',
+      one: '$n회',
+    );
     return '$_temp0';
   }
 
@@ -3161,7 +3256,13 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String lastDoneAgo(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일 전', one: '어제 완료', zero: '오늘 완료');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일 전',
+      one: '어제 완료',
+      zero: '오늘 완료',
+    );
     return '$_temp0';
   }
 
@@ -3395,7 +3496,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String goalDaysLeft(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일 남음');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일 남음',
+    );
     return '$_temp0';
   }
 
@@ -4071,7 +4176,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String copiedMealToast(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '음식 $count개 복사됨');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '음식 $count개 복사됨',
+    );
     return '$_temp0';
   }
 
@@ -4117,43 +4226,71 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String portionUnit(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count개');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count개',
+    );
     return '$_temp0';
   }
 
   @override
   String portionSlice(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count조각');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count조각',
+    );
     return '$_temp0';
   }
 
   @override
   String portionScoop(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count스쿱');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count스쿱',
+    );
     return '$_temp0';
   }
 
   @override
   String portionTbsp(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count큰술');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count큰술',
+    );
     return '$_temp0';
   }
 
   @override
   String portionTsp(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count작은술');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count작은술',
+    );
     return '$_temp0';
   }
 
   @override
   String portionCup(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count컵');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count컵',
+    );
     return '$_temp0';
   }
 
   @override
   String portionGlass(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count잔');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count잔',
+    );
     return '$_temp0';
   }
 
@@ -4162,7 +4299,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recipeItems(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '음식 $count개');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '음식 $count개',
+    );
     return '$_temp0';
   }
 
@@ -4240,7 +4381,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String weekLoggedDays(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count일 기록');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count일 기록',
+    );
     return '$_temp0';
   }
 
@@ -4633,7 +4778,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String planLogged(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '음식 $n개 기록됨');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '음식 $n개 기록됨',
+    );
     return '$_temp0';
   }
 
@@ -4711,7 +4860,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String planImported(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '플랜 $n개를 가져왔어요');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '플랜 $n개를 가져왔어요',
+    );
     return '$_temp0';
   }
 
@@ -4758,7 +4911,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String suppEveryN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일마다', one: '매일');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일마다',
+      one: '매일',
+    );
     return '$_temp0';
   }
 
@@ -4789,7 +4947,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String suppEveryTail(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '일마다');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '일마다',
+    );
     return '$_temp0';
   }
 
@@ -4919,7 +5081,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String movedMealToast(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '음식 $count개를 옮겼어요');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '음식 $count개를 옮겼어요',
+    );
     return '$_temp0';
   }
 
@@ -4945,7 +5111,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String savedMealsCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '식사 $count개');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '식사 $count개',
+    );
     return '$_temp0';
   }
 
@@ -5223,7 +5393,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String historyWorkouts(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '운동 $n회');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '운동 $n회',
+    );
     return '$_temp0';
   }
 
@@ -5356,7 +5530,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String progFails(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n회 후', one: '1회 후');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n회 후',
+      one: '1회 후',
+    );
     return '$_temp0';
   }
 
@@ -6065,7 +6244,13 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String measureNextIn(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일 후', one: '내일', zero: '오늘');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일 후',
+      one: '내일',
+      zero: '오늘',
+    );
     return '$_temp0';
   }
 
@@ -6133,8 +6318,16 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String circuitSummary(int steps, int rounds, String time) {
-    String _temp0 = intl.Intl.pluralLogic(steps, locale: localeName, other: '운동 $steps개');
-    String _temp1 = intl.Intl.pluralLogic(rounds, locale: localeName, other: '$rounds라운드');
+    String _temp0 = intl.Intl.pluralLogic(
+      steps,
+      locale: localeName,
+      other: '운동 $steps개',
+    );
+    String _temp1 = intl.Intl.pluralLogic(
+      rounds,
+      locale: localeName,
+      other: '$rounds라운드',
+    );
     return '$_temp0 · $_temp1 · $time';
   }
 
@@ -6205,7 +6398,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String foodGroupCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '음식 $n개', zero: '아직 음식이 없어요');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '음식 $n개',
+      zero: '아직 음식이 없어요',
+    );
     return '$_temp0';
   }
 
@@ -6325,7 +6523,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String clearWorkoutsTitle(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '운동 $n개를 삭제할까요?');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '운동 $n개를 삭제할까요?',
+    );
     return '$_temp0';
   }
 
@@ -6359,7 +6561,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String reportDays(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일',
+    );
     return '$_temp0';
   }
 
@@ -6401,19 +6607,31 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String reportFood(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '영양 · $n일 평균');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '영양 · $n일 평균',
+    );
     return '$_temp0';
   }
 
   @override
   String reportRecordsLine(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '새 기록 $n개');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '새 기록 $n개',
+    );
     return '$_temp0';
   }
 
   @override
   String reportLiftsLine(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '운동 $n개');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '운동 $n개',
+    );
     return '$_temp0';
   }
 
@@ -6763,13 +6981,22 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recapWorkouts(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '회');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '회',
+    );
     return '$_temp0';
   }
 
   @override
   String recapDays(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '서로 다른 $n일 동안', one: '하루 동안');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '서로 다른 $n일 동안',
+      one: '하루 동안',
+    );
     return '$_temp0';
   }
 
@@ -6876,13 +7103,22 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recapCardioTime(int minutes, int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n번의 운동으로', one: '한 번의 운동으로');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n번의 운동으로',
+      one: '한 번의 운동으로',
+    );
     return '$_temp0 $minutes분';
   }
 
   @override
   String recapCardioCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '유산소 운동 $n회');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '유산소 운동 $n회',
+    );
     return '$_temp0';
   }
 
@@ -6939,7 +7175,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recapMedalsMore(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '외 $n개');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '외 $n개',
+    );
     return '$_temp0';
   }
 
@@ -6974,7 +7214,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recapFresh(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '새 운동');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '새 운동',
+    );
     return '$_temp0';
   }
 
@@ -6988,7 +7232,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recapYearAgo(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n회');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n회',
+    );
     return '1년 전: $_temp0';
   }
 
@@ -7004,7 +7252,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recapFoodStarDays(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일 접시에');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일 접시에',
+    );
     return '$_temp0';
   }
 
@@ -7019,7 +7271,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recapFoodTimes(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일',
+    );
     return '$_temp0';
   }
 
@@ -7231,13 +7487,21 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String voiceMinutes(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count분');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count분',
+    );
     return '$_temp0';
   }
 
   @override
   String voiceSeconds(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count초');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count초',
+    );
     return '$_temp0';
   }
 
@@ -7249,31 +7513,51 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String suppUnitCapsule(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '캡슐');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '캡슐',
+    );
     return '$_temp0';
   }
 
   @override
   String suppUnitPill(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '정');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '정',
+    );
     return '$_temp0';
   }
 
   @override
   String suppUnitScoop(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '스쿱');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '스쿱',
+    );
     return '$_temp0';
   }
 
   @override
   String suppUnitDrop(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '방울');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '방울',
+    );
     return '$_temp0';
   }
 
   @override
   String suppUnitServing(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '회분');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '회분',
+    );
     return '$_temp0';
   }
 
@@ -7288,13 +7572,21 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String suppLeftFor(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일분 남음');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일분 남음',
+    );
     return '$_temp0';
   }
 
   @override
   String suppForDays(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n일');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n일',
+    );
     return '$_temp0';
   }
 
@@ -7452,7 +7744,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String mealAiAdded(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '음식 $n개를 추가했어요');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '음식 $n개를 추가했어요',
+    );
     return '$_temp0';
   }
 
@@ -7657,7 +7953,11 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String wearSyncWaiting(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '운동 $n개가 휴대폰으로 보내기를 기다리는 중');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '운동 $n개가 휴대폰으로 보내기를 기다리는 중',
+    );
     return '$_temp0';
   }
 
@@ -8298,7 +8598,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String recoveryRoundsCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n라운드', one: '1라운드');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n라운드',
+      one: '1라운드',
+    );
     return '$_temp0';
   }
 
@@ -8570,7 +8875,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String reportReadings(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '측정 $n회', one: '측정 1회');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '측정 $n회',
+      one: '측정 1회',
+    );
     return '$_temp0';
   }
 
@@ -8651,7 +8961,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n fasts',
+      one: '1 fast',
+    );
     return '$_temp0';
   }
 
@@ -8865,7 +9180,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n days',
+      one: '1 day',
+    );
     return '$_temp0';
   }
 
@@ -9047,7 +9367,12 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String routesHomeDetail(int n, String distance) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n routes', one: '1 route');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n routes',
+      one: '1 route',
+    );
     return '$_temp0 this month · $distance';
   }
 

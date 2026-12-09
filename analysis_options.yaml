@@ -1,5 +1,8 @@
 include: package:flutter_lints/flutter.yaml
 
+enable-experiment:
+  - null-aware-elements
+
 analyzer:
   exclude:
     - lib/l10n/app_localizations*.dart
@@ -8,6 +11,8 @@ analyzer:
     - server/**
     - packages/**
     - mcp/**
+    - ios/**
+    - web/**
 
 formatter:
   page_width: 110

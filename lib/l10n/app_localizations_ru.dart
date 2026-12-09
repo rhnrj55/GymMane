@@ -2588,12 +2588,15 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String badgeName(String id) {
-    String _temp0 = intl.Intl.selectLogic(id, {
-      'gold': 'Золотой',
-      'blue': 'Синий',
-      'green': 'Зелёный',
-      'other': 'Значок',
-    });
+    String _temp0 = intl.Intl.selectLogic(
+      id,
+      {
+        'gold': 'Золотой',
+        'blue': 'Синий',
+        'green': 'Зелёный',
+        'other': 'Значок',
+      },
+    );
     return '$_temp0';
   }
 
@@ -2627,13 +2630,16 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String heatToneName(String id) {
-    String _temp0 = intl.Intl.selectLogic(id, {
-      'ember': 'Тлеющий уголь',
-      'green': 'Зелёный',
-      'blue': 'Синий',
-      'mono': 'Серый',
-      'other': 'Цвет',
-    });
+    String _temp0 = intl.Intl.selectLogic(
+      id,
+      {
+        'ember': 'Тлеющий уголь',
+        'green': 'Зелёный',
+        'blue': 'Синий',
+        'mono': 'Серый',
+        'other': 'Цвет',
+      },
+    );
     return '$_temp0';
   }
 
@@ -7381,7 +7387,12 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String recapMedalsMore(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'И ещё $n', one: 'И ещё одна');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'И ещё $n',
+      one: 'И ещё одна',
+    );
     return '$_temp0';
   }
 
@@ -9237,7 +9248,12 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n fasts',
+      one: '1 fast',
+    );
     return '$_temp0';
   }
 
@@ -9453,7 +9469,12 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n days',
+      one: '1 day',
+    );
     return '$_temp0';
   }
 
@@ -9635,7 +9656,12 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String routesHomeDetail(int n, String distance) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n routes', one: '1 route');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n routes',
+      one: '1 route',
+    );
     return '$_temp0 this month · $distance';
   }
 

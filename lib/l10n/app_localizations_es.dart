@@ -92,7 +92,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String exerciseCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n ejercicios', one: '$n ejercicio');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ejercicios',
+      one: '$n ejercicio',
+    );
     return '$_temp0';
   }
 
@@ -160,7 +165,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String startCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n EJERCICIOS', one: '$n EJERCICIO');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n EJERCICIOS',
+      one: '$n EJERCICIO',
+    );
     return 'EMPEZAR · $_temp0';
   }
 
@@ -470,7 +480,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String streakDays(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'días', one: 'día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'días',
+      one: 'día',
+    );
     return 'racha de $n $_temp0';
   }
 
@@ -1202,7 +1217,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String setCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n series', one: '$n serie');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n series',
+      one: '$n serie',
+    );
     return '$_temp0';
   }
 
@@ -1833,7 +1853,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String daysUnit(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'días', one: 'día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'días',
+      one: 'día',
+    );
     return '$_temp0';
   }
 
@@ -2017,7 +2042,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String platesOwned(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n medidas', one: '$n medida');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n medidas',
+      one: '$n medida',
+    );
     return '$_temp0';
   }
 
@@ -2199,7 +2229,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String dayCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n días', one: '$n día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n días',
+      one: '$n día',
+    );
     return '$_temp0';
   }
 
@@ -2511,12 +2546,15 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String badgeName(String id) {
-    String _temp0 = intl.Intl.selectLogic(id, {
-      'gold': 'Dorada',
-      'blue': 'Azul',
-      'green': 'Verde',
-      'other': 'Insignia',
-    });
+    String _temp0 = intl.Intl.selectLogic(
+      id,
+      {
+        'gold': 'Dorada',
+        'blue': 'Azul',
+        'green': 'Verde',
+        'other': 'Insignia',
+      },
+    );
     return '$_temp0';
   }
 
@@ -2548,13 +2586,16 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String heatToneName(String id) {
-    String _temp0 = intl.Intl.selectLogic(id, {
-      'ember': 'Brasa',
-      'green': 'Verde',
-      'blue': 'Azul',
-      'mono': 'Gris',
-      'other': 'Color',
-    });
+    String _temp0 = intl.Intl.selectLogic(
+      id,
+      {
+        'ember': 'Brasa',
+        'green': 'Verde',
+        'blue': 'Azul',
+        'mono': 'Gris',
+        'other': 'Color',
+      },
+    );
     return '$_temp0';
   }
 
@@ -2879,7 +2920,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String routineCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n rutinas', one: '1 rutina');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n rutinas',
+      one: '1 rutina',
+    );
     return '$_temp0';
   }
 
@@ -3122,7 +3168,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String repCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n reps', one: '$n rep');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n reps',
+      one: '$n rep',
+    );
     return '$_temp0';
   }
 
@@ -3483,7 +3534,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String goalDaysLeft(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'Quedan $n días', one: 'Queda 1 día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Quedan $n días',
+      one: 'Queda 1 día',
+    );
     return '$_temp0';
   }
 
@@ -4272,13 +4328,23 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String portionCup(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count tazas', one: '1 taza');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count tazas',
+      one: '1 taza',
+    );
     return '$_temp0';
   }
 
   @override
   String portionGlass(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count vasos', one: '1 vaso');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count vasos',
+      one: '1 vaso',
+    );
     return '$_temp0';
   }
 
@@ -4907,7 +4973,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String suppEveryN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'Cada $n días', one: 'Cada día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Cada $n días',
+      one: 'Cada día',
+    );
     return '$_temp0';
   }
 
@@ -4938,7 +5009,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String suppEveryTail(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'días', one: 'día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'días',
+      one: 'día',
+    );
     return '$_temp0';
   }
 
@@ -5387,7 +5463,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String historyWorkouts(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n ENTRENOS', one: '1 ENTRENO');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ENTRENOS',
+      one: '1 ENTRENO',
+    );
     return '$_temp0';
   }
 
@@ -5522,7 +5603,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String progFails(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fallos', one: '1 fallo');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n fallos',
+      one: '1 fallo',
+    );
     return '$_temp0';
   }
 
@@ -6563,7 +6649,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String reportDays(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n días', one: '1 día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n días',
+      one: '1 día',
+    );
     return '$_temp0';
   }
 
@@ -6628,7 +6719,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String reportLiftsLine(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n ejercicios', one: '1 ejercicio');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ejercicios',
+      one: '1 ejercicio',
+    );
     return '$_temp0';
   }
 
@@ -6980,7 +7076,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String recapWorkouts(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'entrenos', one: 'entreno');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'entrenos',
+      one: 'entreno',
+    );
     return '$_temp0';
   }
 
@@ -7098,7 +7199,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String recapCardioTime(int minutes, int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n entrenos', one: 'un entreno');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n entrenos',
+      one: 'un entreno',
+    );
     return '$minutes min en $_temp0';
   }
 
@@ -7166,7 +7272,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String recapMedalsMore(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'Y $n más', one: 'Y una más');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'Y $n más',
+      one: 'Y una más',
+    );
     return '$_temp0';
   }
 
@@ -7220,7 +7331,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String recapYearAgo(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n entrenos', one: '1 entreno');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n entrenos',
+      one: '1 entreno',
+    );
     return 'Hace un año: $_temp0';
   }
 
@@ -7256,7 +7372,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String recapFoodTimes(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n días', one: '1 día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n días',
+      one: '1 día',
+    );
     return '$_temp0';
   }
 
@@ -7500,31 +7621,56 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String suppUnitCapsule(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'cápsulas', one: 'cápsula');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'cápsulas',
+      one: 'cápsula',
+    );
     return '$_temp0';
   }
 
   @override
   String suppUnitPill(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'pastillas', one: 'pastilla');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'pastillas',
+      one: 'pastilla',
+    );
     return '$_temp0';
   }
 
   @override
   String suppUnitScoop(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'cazos', one: 'cazo');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'cazos',
+      one: 'cazo',
+    );
     return '$_temp0';
   }
 
   @override
   String suppUnitDrop(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'gotas', one: 'gota');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'gotas',
+      one: 'gota',
+    );
     return '$_temp0';
   }
 
   @override
   String suppUnitServing(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'raciones', one: 'ración');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'raciones',
+      one: 'ración',
+    );
     return '$_temp0';
   }
 
@@ -7550,7 +7696,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String suppForDays(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n días', one: '1 día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n días',
+      one: '1 día',
+    );
     return '$_temp0';
   }
 
@@ -8580,7 +8731,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String recoveryRoundsCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n rondas', one: '1 ronda');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n rondas',
+      one: '1 ronda',
+    );
     return '$_temp0';
   }
 
@@ -8855,7 +9011,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String reportReadings(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n lecturas', one: '1 lectura');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n lecturas',
+      one: '1 lectura',
+    );
     return '$_temp0';
   }
 
@@ -8937,7 +9098,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n ayunos', one: '1 ayuno');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ayunos',
+      one: '1 ayuno',
+    );
     return '$_temp0';
   }
 
@@ -9154,7 +9320,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n días', one: '1 día');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n días',
+      one: '1 día',
+    );
     return '$_temp0';
   }
 
@@ -9336,7 +9507,12 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String routesHomeDetail(int n, String distance) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n rutas', one: '1 ruta');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n rutas',
+      one: '1 ruta',
+    );
     return '$_temp0 este mes · $distance';
   }
 

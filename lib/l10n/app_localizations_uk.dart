@@ -92,7 +92,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String exerciseCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n вправ', one: '$n вправа');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n вправ',
+      one: '$n вправа',
+    );
     return '$_temp0';
   }
 
@@ -160,7 +165,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String startCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n ВПРАВ', one: '$n ВПРАВА');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n ВПРАВ',
+      one: '$n ВПРАВА',
+    );
     return 'ПОЧАТИ · $_temp0';
   }
 
@@ -1202,7 +1212,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String setCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n підходів', one: '$n підхід');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n підходів',
+      one: '$n підхід',
+    );
     return '$_temp0';
   }
 
@@ -1833,7 +1848,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String daysUnit(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'днів', one: 'день');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'днів',
+      one: 'день',
+    );
     return '$_temp0';
   }
 
@@ -2018,7 +2038,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String platesOwned(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n розмірів', one: '$n розмір');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n розмірів',
+      one: '$n розмір',
+    );
     return '$_temp0';
   }
 
@@ -2199,7 +2224,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String dayCount(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n днів', one: '$n день');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n днів',
+      one: '$n день',
+    );
     return '$_temp0';
   }
 
@@ -2510,12 +2540,15 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String badgeName(String id) {
-    String _temp0 = intl.Intl.selectLogic(id, {
-      'gold': 'Золотий',
-      'blue': 'Синій',
-      'green': 'Зелений',
-      'other': 'Значок',
-    });
+    String _temp0 = intl.Intl.selectLogic(
+      id,
+      {
+        'gold': 'Золотий',
+        'blue': 'Синій',
+        'green': 'Зелений',
+        'other': 'Значок',
+      },
+    );
     return '$_temp0';
   }
 
@@ -2547,13 +2580,16 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String heatToneName(String id) {
-    String _temp0 = intl.Intl.selectLogic(id, {
-      'ember': 'Жар',
-      'green': 'Зелений',
-      'blue': 'Синій',
-      'mono': 'Сірий',
-      'other': 'Колір',
-    });
+    String _temp0 = intl.Intl.selectLogic(
+      id,
+      {
+        'ember': 'Жар',
+        'green': 'Зелений',
+        'blue': 'Синій',
+        'mono': 'Сірий',
+        'other': 'Колір',
+      },
+    );
     return '$_temp0';
   }
 
@@ -4275,13 +4311,23 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String portionTbsp(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count ст. л.', one: '1 ст. л.');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ст. л.',
+      one: '1 ст. л.',
+    );
     return '$_temp0';
   }
 
   @override
   String portionTsp(int count) {
-    String _temp0 = intl.Intl.pluralLogic(count, locale: localeName, other: '$count ч. л.', one: '1 ч. л.');
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ч. л.',
+      one: '1 ч. л.',
+    );
     return '$_temp0';
   }
 
@@ -5580,7 +5626,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String progFails(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n невдач', one: '1 невдачі');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n невдач',
+      one: '1 невдачі',
+    );
     return '$_temp0';
   }
 
@@ -7270,7 +7321,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String recapMedalsMore(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: 'І ще $n', one: 'І ще одна');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: 'І ще $n',
+      one: 'І ще одна',
+    );
     return '$_temp0';
   }
 
@@ -9125,7 +9181,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String ramadanFasted(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n fasts', one: '1 fast');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n fasts',
+      one: '1 fast',
+    );
     return '$_temp0';
   }
 
@@ -9341,7 +9402,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String suppDaysN(int n) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n days', one: '1 day');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n days',
+      one: '1 day',
+    );
     return '$_temp0';
   }
 
@@ -9523,7 +9589,12 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String routesHomeDetail(int n, String distance) {
-    String _temp0 = intl.Intl.pluralLogic(n, locale: localeName, other: '$n routes', one: '1 route');
+    String _temp0 = intl.Intl.pluralLogic(
+      n,
+      locale: localeName,
+      other: '$n routes',
+      one: '1 route',
+    );
     return '$_temp0 this month · $distance';
   }
 

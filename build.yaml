@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      dart_dev_build|kernel:
+        options:
+          enable-experiment:
+            - null-aware-elements

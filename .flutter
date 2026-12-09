@@ -1,0 +1,3 @@
+{
+  "dart-flags": ["--enable-experiment=null-aware-elements"]
+}
