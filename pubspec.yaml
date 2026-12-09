@@ -4,11 +4,7 @@ publish_to: 'none'
 version: 2.7.0+18
 
 environment:
-  sdk: ^3.5.0
-
-dart:
-  experiments:
-    - null-aware-elements
+  sdk: ^3.10.0
 
 dependencies:
   flutter:
